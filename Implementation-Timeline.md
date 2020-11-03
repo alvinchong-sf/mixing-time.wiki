@@ -4,6 +4,7 @@
    * review Vanilla JavaScript
 
 ### Day2:
+   * Election Day/Go Vote
    * Finalizing the shell/skeleton of the game 
    * Adding functionality 
    * Adding design 
